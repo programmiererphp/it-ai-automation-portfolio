@@ -5,3 +5,4 @@
 - Portfolio. Category Data & workflows combined with CSV returned three projects. Language changed and persisted. All screenshot images loaded. External projects checked at entry and selected local interactions only. No paid AI calls, signups or private data used in testing.
 - Scope. No production integration, browser model availability, exhaustive device matrix or legal compliance certification implied.
 - Node 24 ran 21 tests with 21 passes in temporary copies, adding .ts import suffixes and omitting type-only imports for native execution. Production logic unchanged.
+- GitHub Pages smoke test passed. Both article languages, all 12 image placements, 19 catalog cleanup edits and 810 dashboard records after filtering to 30 days were verified on the published GitHub Pages URL.
