@@ -1,0 +1,203 @@
+[
+  {
+    "id": "OK-catalog-V1",
+    "name": "CatalogPilot · Agentic Product Data Manager",
+    "category": [
+      "Daten & Prozesse",
+      "Data & workflows"
+    ],
+    "tech": [
+      "React",
+      "TypeScript",
+      "CSV",
+      "XML",
+      "JSON",
+      "n8n"
+    ],
+    "description": [
+      "Unterschiedliche Lieferantenformate in einen prüfbaren Katalog überführen. Fehler erkennen, Textentwürfe vergleichen und erst nach Freigabe exportieren. n8n als Workflow-Beispiel.",
+      "Turn supplier feeds into a reviewable catalog. Detect errors, compare copy drafts and approve before exporting. Includes a sample n8n workflow."
+    ],
+    "featured": true,
+    "image": "screenshots/catalog.jpg",
+    "url": "catalog/",
+    "source": "media/CatalogPilot-source.zip"
+  },
+  {
+    "id": "OK-commerce-V1",
+    "name": "KlarMarge · Commerce Intelligence Dashboard",
+    "category": [
+      "E-Commerce & BI",
+      "E-commerce & BI"
+    ],
+    "tech": [
+      "React",
+      "TypeScript",
+      "CSV",
+      "BI"
+    ],
+    "description": [
+      "Wo bleibt nach Retouren und Werbung noch Marge? Kanäle vergleichen, Budgets umschichten und die modellierte Gewinnänderung prüfen.",
+      "Which channels remain profitable after returns and ads? Compare channels, simulate budget shifts and review modeled profit."
+    ],
+    "featured": true,
+    "image": "screenshots/commerce.jpg",
+    "url": "commerce/",
+    "source": "media/KlarMarge-source.zip"
+  },
+  {
+    "id": "OK-2-V1",
+    "name": "Process Detective",
+    "category": [
+      "Daten & Prozesse",
+      "Data & workflows"
+    ],
+    "tech": [
+      "CSV",
+      "Process Mining",
+      "BI"
+    ],
+    "description": [
+      "Ereignisprotokolle in Prozessvarianten und Zeitintervalle übersetzen. Das Beispiel mit 25 Fällen zeigt, wo sich Nacharbeit häuft.",
+      "Turn event logs into process variants and cycle times. A 25-case example highlights repeated work."
+    ],
+    "featured": false,
+    "image": "screenshots/p2.jpg",
+    "url": "https://process-detective.ai.studio/"
+  },
+  {
+    "id": "OK-0-V1",
+    "name": "FormShift AI",
+    "category": [
+      "Daten & Prozesse",
+      "Data & workflows"
+    ],
+    "tech": [
+      "PDF",
+      "JSON",
+      "CSV",
+      "Gemini"
+    ],
+    "description": [
+      "Aus einem PDF-Antrag ein prüfbares Feldschema und ein ausfüllbares Webformular entwickeln. Die integrierte Demo zeigt den Weg bis zum Datenexport.",
+      "Turn a PDF application into a reviewable schema and a fillable form. The built-in example shows the path to structured export."
+    ],
+    "featured": false,
+    "image": "screenshots/p0.jpg",
+    "url": "https://formshift-ai-663424522262.us-west1.run.app/"
+  },
+  {
+    "id": "OK-12-V1",
+    "name": "DocScan Cleaner",
+    "category": [
+      "Daten & Prozesse",
+      "Data & workflows"
+    ],
+    "tech": [
+      "JPEG",
+      "Browser"
+    ],
+    "description": [
+      "Schief fotografierte Dokumente für die Ablage aufbereiten. Vier Eckpunkte korrigieren, Bild drehen und den Ausschnitt lokal optimieren.",
+      "Prepare photographed documents for archiving. Adjust four corners, rotate the image and optimize the crop locally."
+    ],
+    "featured": false,
+    "image": "screenshots/p12.jpg",
+    "url": "https://docscan-cleaner-590645310944.us-west1.run.app/"
+  },
+  {
+    "id": "OK-17-V1",
+    "name": "AV-Transit-Radar",
+    "category": [
+      "Civic Tech",
+      "Civic tech"
+    ],
+    "tech": [
+      "Filter",
+      "BI"
+    ],
+    "description": [
+      "Autonome Nahverkehrsfahrzeuge anhand von Kapazität und Einsatzreife vergleichen. Bürger- und Fachansicht erschließen denselben Datenbestand.",
+      "Compare autonomous transit vehicles by capacity and readiness. Public and expert views present the same dataset."
+    ],
+    "featured": false,
+    "image": "screenshots/p17.jpg",
+    "url": "https://av-transit-radar-590645310944.us-west1.run.app/"
+  },
+  {
+    "id": "OK-4-V1",
+    "name": "Azubi-Rocket",
+    "category": [
+      "Lernen & Zusammenarbeit",
+      "Learning & collaboration"
+    ],
+    "tech": [
+      "Web UI",
+      "i18n"
+    ],
+    "description": [
+      "Eine mehrsprachige Schrittfolge macht den Weg zur Ausbildung überschaubar, von der Berufswahl bis zu den Bewerbungsunterlagen.",
+      "A multilingual guide breaks vocational applications into steps, from choosing a profession to preparing documents."
+    ],
+    "featured": false,
+    "image": "screenshots/p4.jpg",
+    "url": "https://azubi-rocket.ai.studio/"
+  },
+  {
+    "id": "OK-1-V1",
+    "name": "Two for the Road",
+    "category": [
+      "Lernen & Zusammenarbeit",
+      "Learning & collaboration"
+    ],
+    "tech": [
+      "Web UI",
+      "i18n"
+    ],
+    "description": [
+      "Zwei Menschen wählen verdeckt einen Ausflug und schätzen die Wahl des anderen. Einladungslinks und ein Computermodus erleichtern den Einstieg.",
+      "Two players secretly choose an outing and predict each other’s choice. Invite links and a computer mode make it easy to start."
+    ],
+    "featured": false,
+    "image": "screenshots/p1.jpg",
+    "url": "https://two-for-the-road.ai.studio/"
+  },
+  {
+    "id": "OK-5-V1",
+    "name": "LineMates",
+    "category": [
+      "Lernen & Zusammenarbeit",
+      "Learning & collaboration"
+    ],
+    "tech": [
+      "Browser",
+      "Web UI"
+    ],
+    "description": [
+      "Eine gemeinsame Zeichenaufgabe gibt dem ersten Gespräch einen Anlass. Der interaktive Übungstisch erklärt das Zeichnen auf vorgegebenen Pfaden.",
+      "A shared drawing challenge starts a conversation. An interactive practice board teaches drawing along dotted paths."
+    ],
+    "featured": false,
+    "image": "screenshots/p5.jpg",
+    "url": "https://linemates.ai.studio/"
+  },
+  {
+    "id": "OK-6-V1",
+    "name": "StoryDuett",
+    "category": [
+      "Lernen & Zusammenarbeit",
+      "Learning & collaboration"
+    ],
+    "tech": [
+      "Gemini",
+      "i18n"
+    ],
+    "description": [
+      "Interaktive Geschichten mit Sprachfilter und eigener Texteingabe. Ein Italienisch-A1-Szenario verbindet Entscheidungen mit Sprachpraxis. KI-Erzeugung mit Sitzungslimit.",
+      "Interactive stories with language filters and free text. An Italian A1 scenario combines decisions with language practice. AI generation has a session limit."
+    ],
+    "featured": false,
+    "image": "screenshots/p6.jpg",
+    "url": "https://storyduett.ai.studio/"
+  }
+]

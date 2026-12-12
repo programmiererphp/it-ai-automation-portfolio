@@ -1,0 +1,34 @@
+<p>A supplier sends a spreadsheet on Friday. The column labeled “Price” says 29.90. Can the shop display that number on Monday? The difference between net purchase cost and recommended retail price could determine whether the merchant loses money on every order.</p>
+<p>Start with a data agreement that defines currency, tax treatment, unit of sale, effective dates and the meaning of blank fields. Reserve model judgment for actual ambiguity.</p>
+<h2>When does an agent help?</h2>
+<p>A deterministic pipeline validates a positive price, checks a GTIN check digit and looks up a SKU. An agent can choose the next check within limits. For an unfamiliar column such as “Old retail”, it might retrieve previous files, inspect a supplier glossary and propose a mapping with evidence. Without clear evidence the price stays blocked. For 10,000 rows with one new heading, a single reviewed mapping can replace thousands of model calls.</p>
+<h2>From supplier to storefront</h2>
+<div class="flow"><b>Webhook / file</b> → <b>Stage</b> → <b>Map</b> → <b>Validate</b> → <b>Approve</b> → <b>Reconcile</b></div><small>Flow-ID EC-01-EN</small>
+<p>In this design the ERP owns stock and purchasing costs, the PIM owns product specifications, and the shop owns published presentation. The CRM gets only references needed for service. Agree on ownership per field before migrating.</p>
+<ol><li>Stage CSV, XML and JSON. Identify each run by supplier, file checksum and import version. Preserve leading zeros in identifiers.</li><li>Quarantine products with the same GTIN but conflicting sizes. A valid check digit does not prove identity. A blank field must not silently erase an existing material.</li><li>Generate bilingual titles from verified attributes such as stainless steel and 750 ml. “Dishwasher safe” needs separate evidence. Review proposed changes alongside the originals and sources.</li><li>Write a small approved batch. Shopify’s <code>productSet</code> can remove omitted entries from supplied lists. WooCommerce supports batch changes. Read back the target records and compare them with the approved version.</li></ol>
+<p><a href="catalog/">Try CatalogPilot</a> and check which problems still block approval after cleanup. The demo exports files and illustrates possible system adapters.</p>
+<h2>Orchestration in n8n</h2>
+<p>An authenticated webhook receives a delivery notice. The parser separates valid rows from exceptions. The agent can read the PIM and draft edits. A write tool requires approval for the specific version. Editing invalidates approval.</p>
+<p>After a timeout, check whether the shop already applied the update. Retry only transient failures with a limit. Send unit conflicts and access failures to an error workflow with a run ID and error class. Keep credentials and complete customer messages out of logs.</p>
+<h2>What is the next advertising euro worth?</h2>
+<div class="flow"><b>Orders + costs</b> → <b>Returns</b> → <b>Contribution</b> → <b>Hypothesis</b> → <b>Budget test</b> → <b>Measure</b></div><small>Flow-ID EC-02-EN</small>
+<p>Consider two fictional channels with €12,000 and €9,000 in attributed sales before returns. Both spend €2,000. Refunds of €3,000 and €500 leave €9,000 and €8,500 in net revenue. Net ROAS is 4.50 versus 4.25. Channel A leads.</p>
+<p>Subtract €6,500 and €5,000 for goods, shipping, fees and return handling, then deduct advertising. A contributes €500 and B contributes €1,500 before fixed costs. Reconcile orders across sources so each counts only once.</p>
+<p>Could B absorb more spend? Average and marginal returns differ. Simulate a shift in <a href="commerce/">KlarMarge</a>, then test comparable regions against a control. Measure incremental contribution after the returns window closes. Attribution alone cannot establish causality.</p>
+<h2>Three operational decisions</h2>
+<ul><li><strong>Competition.</strong> Match authorized price feeds by GTIN, pack size, availability and shipping. A smaller package may explain an apparent price drop. Block changes below the margin floor.</li><li><strong>Replenishment.</strong> Twelve units a day, seven days of lead time and 20 safety units imply a reorder point of 104. With 68 on hand and 15 arriving in time, the gap is 21. Order frequency, minimum quantities and seasonality inform the final order.</li><li><strong>Service.</strong> “Does not fit” and “wrong size shipped” require different checks. Compare ordered and dispatched variants, draft a reply and aggregate reasons by SKU. Escalate uncertain refunds to staff.</li></ul>
+<h2>Pilot priorities</h2><p>Indicative ranking for frequent supplier updates, to be verified in the pilot.</p>
+<div class="scroll"><table><tr><th>Project</th><th>Value</th><th>Effort</th><th>Measure</th></tr>
+<tr><td>Import checks</td><td>High</td><td>Low</td><td>Errors per 1,000 rows</td></tr>
+<tr><td>Margin reporting</td><td>High</td><td>Medium</td><td>Accounting discrepancy</td></tr>
+<tr><td>PIM sync</td><td>High</td><td>High</td><td>Unresolved differences</td></tr>
+<tr><td>Copy drafts</td><td>Medium</td><td>Low</td><td>Editing time per SKU</td></tr>
+<tr><td>Return classification</td><td>Medium</td><td>Medium</td><td>Sample error rate</td></tr>
+<tr><td>Reordering</td><td>Medium</td><td>High</td><td>Stockout days and tied capital</td></tr></table></div><small>Table-ID EC-03-EN</small>
+<h2>The first 90 days</h2>
+<p><strong>Days 1–15.</strong> Follow a file from purchasing to publication. Measure rework, elapsed time and error types. Assign owners and stop conditions.</p>
+<p><strong>Days 16–30.</strong> Connect one supplier read-only. Replay known errors. Detect all critical price and identity conflicts in the reference sample.</p>
+<p><strong>Days 31–60.</strong> Run in parallel in a test shop. Inject duplicates, outages and repeat deliveries. Rehearse rollback and compare time including reviews and model costs.</p>
+<p><strong>Days 61–90.</strong> Release one approved category. Reconcile daily. Stop writes for unexplained price discrepancies. Review results before expanding.</p>
+<h2>Sources and documentation</h2>
+<ul><li>GS1 · <a href="https://ref.gs1.org/standards/genspecs/">General Specifications</a></li><li>Shopify · <a href="https://shopify.dev/docs/api/admin-graphql/latest/mutations/productSet">GraphQL Admin API · productSet</a></li><li>WooCommerce · <a href="https://developer.woocommerce.com/docs/apis/rest-api/v3/products">Products REST API</a></li><li>n8n · <a href="https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/">Webhook</a> · <a href="https://docs.n8n.io/advanced-ai/human-in-the-loop-tools/">Human review</a> · <a href="https://docs.n8n.io/flow-logic/error-handling/">Error handling</a></li><li>Google Meridian · <a href="https://developers.google.com/meridian/docs/post-modeling/interpret-optimizations">Interpret the optimizations</a></li></ul>

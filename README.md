@@ -1,2 +1,16 @@
-# it-ai-automation-portfolio
-Oleg Khutoryansky · E-Commerce, Data Management &amp; Agentic Automation · Interactive demos and technical article in German and English
+# Oleg Khutoryansky · IT portfolio
+
+[Portfolio](https://programmiererphp.github.io/it-ai-automation-portfolio/) · [CatalogPilot](https://programmiererphp.github.io/it-ai-automation-portfolio/catalog/) · [KlarMarge](https://programmiererphp.github.io/it-ai-automation-portfolio/commerce/) · [Fachartikel](https://programmiererphp.github.io/it-ai-automation-portfolio/article.html)
+
+![Portfolio · OLEG-PORTFOLIO-V1](media/portfolio.jpg)
+
+German and English portfolio of applied software projects. Built for static hosting at a domain root or a GitHub Pages repository path. Publish this directory from main, root. For local testing, serve the directory over HTTP (e.g. python -m http.server). Opening the portfolio directly from disk will prevent JSON loading.
+
+## Projects
+Append a trusted object to PROJECTS.json with unique id, name, category and description as [German, English], tech as string array, featured boolean, image and url. An optional source URL adds a source link. Use relative paths for internal files. Review external demos before updating the catalog. No build step.
+
+## Demos
+catalog/index.html and commerce/index.html are independent compiled single-file React applications made in Google AI Studio. They also work offline. Editable snapshots are in media as source ZIPs. Dependency versions are not locked. The original Studio builds were tested, the reconstructed source packages were not rebuilt separately. PROMPTS.md records build instructions. No cloud API keys required. Optional browser AI depends on local model availability. Only use synthetic data.
+- Import media/check.csv into KlarMarge. Expect €2,700 net sales, €1,050 contribution, 9.0 net ROAS, €20 CAC, 10% conversion.
+- Run CatalogPilot cleanup. Expect unresolved identifier errors to block approval. Load a clean reference to try export. Integrations are illustrative.
+- The article uses de.html and en.html as fragments. Screenshots are actual app views, with identifiers in PROJECTS.json.
