@@ -1,0 +1,19 @@
+<p>The milling machine is available again at 10 am. A courier is already waiting. Sales wants the largest customer first. Dispatch favors the oldest order. Finance would like to know what those opinions cost.</p>
+<p>This fictional plant has four hours of machine time and four hours of work. Meeting every deadline is still impossible. An AI agent and a scheduling solver can tackle different parts of the problem.</p>
+<h2>Four hours, three promises</h2>
+<p>All parts are ready. The machine processes one job at a time without interruption. Durations include setup. Assume a fixed additional cost per missed deadline.</p>
+<ul><li><strong>A · Housing.</strong> Two hours of work, noon pickup. Missing it costs €900 in special transport and rework.</li><li><strong>B · Bracket.</strong> One hour of work, 11 am pickup. A delay costs €1,200.</li><li><strong>C · Cover.</strong> One hour of work, 2 pm pickup. A delay costs €400.</li></ul>
+<p>Starting A first puts B at 1 pm at the earliest. Starting B first puts A at 1 pm. C fits at the end either way. The cheapest internal sequence is B, A, C at €900. Good scheduling software can already give that answer.</p>
+<h2>The agent finds another option</h2>
+<p>Purchasing records reveal an approved subcontractor that produced the bracket three months ago. The agent checks drawing revision, outsourcing permission and inspection requirements. It drafts a request asking whether the checked part can reach the agreed handover point by 11 am, including transport.</p>
+<p>Suppose the supplier confirms and charges €550 above internal production cost including delivery. The plant starts A immediately and has an hour to spare after C. The advantage over the best internal schedule is €350. A comparison of hourly machining rates would miss it.</p>
+<div id="experiment"></div>
+<p>At a €900 premium both options break even. Risk can move that threshold. A hypothetical 20% chance of missing delivery at an extra €1,200 adds €240 in expected cost. The €350 advantage falls to €110. The slider assumes certain delivery.</p>
+<h2>How the components work together</h2>
+<p><strong>Production status.</strong> Read-only plant data supplies machine state, remaining runtime and timestamps. Where an OPC UA server exposes historical records, the agent can investigate previous interruptions. A stale signal is insufficient for a new promise.</p>
+<p><strong>Scheduling.</strong> A solver such as OR-Tools models start times, durations, resources and dependencies. A binary variable flags each late finish. Minimize the sum of the associated penalties. Real plants also need shifts, tools, staff and inspection slots.</p>
+<p><strong>The agent.</strong> Look for missing evidence and feasible alternatives. Attach a cost, source and expiry to each option, then rerun the solver. Production managers compare the two best plans and approve one. The agent needs no write access to machine controls.</p>
+<h2>A question for the next investment meeting</h2>
+<p>How often would a later pickup have beaten a second machine? Replay each past disruption with extra capacity and again with a more flexible courier contract. In this example a confirmed 1 pm pickup for A would resolve the conflict.</p>
+<p>Start with ten past disruptions. Alongside cost and on-time delivery, count existing commitments displaced by each revised schedule. A workshop reorganizing every ten minutes will eventually struggle to find time for milling.</p>
+<h2>Technical sources</h2><p class="sources"><a href="https://developers.google.com/optimization/scheduling/job_shop">Google OR-Tools · Job shop scheduling</a> · <a href="https://reference.opcfoundation.org/specs/OPC-10000-11/4">OPC Foundation · Historical Access</a></p>

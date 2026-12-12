@@ -14,3 +14,11 @@ catalog/index.html and commerce/index.html are independent compiled single-file 
 - Import media/check.csv into KlarMarge. Expect €2,700 net sales, €1,050 contribution, 9.0 net ROAS, €20 CAC, 10% conversion.
 - Run CatalogPilot cleanup. Expect unresolved identifier errors to block approval. Load a clean reference to try export. Integrations are illustrative.
 - The article uses de.html and en.html as fragments. Screenshots are actual app views, with identifiers in PROJECTS.json.
+
+## Fachartikel / Articles
+- [Multichannel marketing](marketing.html)
+- [n8n and B2B sales](n8n.html)
+- [Manufacturing](produktion.html)
+- [Hotel distribution](hotel.html)
+
+Each page uses series.js and the two corresponding fragments in articles/. Calculations are illustrative and run locally.
