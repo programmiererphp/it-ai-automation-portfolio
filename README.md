@@ -6,6 +6,13 @@
 
 German and English portfolio of applied software projects. Built for static hosting at a domain root or a GitHub Pages repository path. Publish this directory from main, root. For local testing, serve the directory over HTTP (e.g. python -m http.server). Opening the portfolio directly from disk will prevent JSON loading.
 
+## Social Apps
+
+Browser games that give people something to do together before they decide whether to meet in person:
+
+- **[Two for the Road](https://two-for-the-road.ai.studio/)** · Short two-player postcard games. In *The €5 Conspiracy*, players pick a small outing in Göttingen and compare their choices.
+- **[LineMates](https://linemates.ai.studio/)** · A cooperative drawing game for adults. Players draw secret words along dotted paths and solve the pictures together.
+
 ## Projects
 Append a trusted object to PROJECTS.json with unique id, name, category and description as [German, English], tech as string array, featured boolean, image and url. An optional source URL adds a source link. Use relative paths for internal files. Review external demos before updating the catalog. No build step.
 
