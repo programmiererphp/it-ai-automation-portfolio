@@ -13,6 +13,8 @@ Browser games that give people something to do together before they decide wheth
 - **[Two for the Road](https://two-for-the-road.ai.studio/)** · Short two-player postcard games. In *The €5 Conspiracy*, players pick a small outing in Göttingen and compare their choices.
 - **[LineMates](https://linemates.ai.studio/)** · A cooperative drawing game for adults. Players draw secret words along dotted paths and solve the pictures together.
 
+- **[Throwback](https://throwback-1.ai.studio/)** · A playable storytelling demo with four rounds and fictional partners. Try guessing how a story ends or imagining a different life. No sign-in or live matching in this showcase.
+
 ## Projects
 Append a trusted object to PROJECTS.json with unique id, name, category and description as [German, English], tech as string array, featured boolean, image and url. An optional source URL adds a source link. Use relative paths for internal files. Review external demos before updating the catalog. No build step.
 
