@@ -222,6 +222,26 @@
     "url": "https://emoji-code-geschlossener-pilot.ai.studio/"
   },
   {
+    "id": "OK-our-soundtrack-showcase",
+    "name": "Our Soundtrack · Spielbare Demo",
+    "category": [
+      "Lernen & Zusammenarbeit",
+      "Learning & collaboration"
+    ],
+    "description": [
+      "Fiktive Songs wählen, Hinweise geben und herausfinden, welcher Titel zur Geschichte des Gegenübers passt. Mit Demo-Partner oder zu zweit am selben Gerät.",
+      "Pick fictional songs, drop clues and discover which track suits your partner's story. Play with a fictional partner or share one device."
+    ],
+    "tech": [
+      "React",
+      "TypeScript",
+      "Demo"
+    ],
+    "featured": false,
+    "image": "media/our-soundtrack.svg",
+    "url": "https://our-soundtrack-663424522262.us-west1.run.app/"
+  },
+  {
     "id": "OK-truth-fiction-showcase",
     "name": "Truth & Fiction · Spielbare Demo",
     "category": [
