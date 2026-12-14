@@ -222,6 +222,26 @@
     "url": "https://emoji-code-geschlossener-pilot.ai.studio/"
   },
   {
+    "id": "OK-good-feelings-showcase",
+    "name": "Good Feelings · Spielbare Demo",
+    "category": [
+      "Lernen & Zusammenarbeit",
+      "Learning & collaboration"
+    ],
+    "description": [
+      "Ein Gesprächsspiel für Familien: Beispielsätze auswählen und gemeinsam ein Kartenhaus bauen. Öffentliche Demo mit fiktiven Karten an einem Gerät, ohne Anmeldung oder Speicherung.",
+      "A conversation game for families: choose sample responses and build a card house together. Fictional cards on one shared device, with no account or storage."
+    ],
+    "tech": [
+      "React",
+      "TypeScript",
+      "Demo"
+    ],
+    "featured": false,
+    "image": "media/good-feelings.svg",
+    "url": "https://good-feelings.ai.studio/"
+  },
+  {
     "id": "OK-everyday-adventures-showcase",
     "name": "Everyday Adventures · Spielbare Demo",
     "category": [
