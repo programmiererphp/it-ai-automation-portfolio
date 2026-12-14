@@ -18,6 +18,7 @@ Browser games that give people something to do together before they decide wheth
 - **[Everyday Adventures](https://everyday-adventures-663424522262.us-west1.run.app/)** · Turn an ordinary walk into an absurd little mission. Try a fictional companion or share one device, and collect completed missions in a journal. No sign-in or live matching.
 - **[Good Feelings](https://good-feelings.ai.studio/)** · Choose fictional responses to conversation cards and build a card house together. The public demo is shared-device only, with no accounts or storage.
 - **[Truth & Fiction](https://truth-fiction-663424522262.us-west1.run.app/)** · Spot the bluff in fictional stories. Try a playable round without sign-in or live matching.
+- **[Our Soundtrack](https://our-soundtrack-663424522262.us-west1.run.app/)** · Pick tracks from a fictional catalogue, drop clues and compare your choices. Play with a demo partner or share one device. No sign-in or live matching.
 
 ## Projects
 Append a trusted object to PROJECTS.json with unique id, name, category and description as [German, English], tech as string array, featured boolean, image and url. An optional source URL adds a source link. Use relative paths for internal files. Review external demos before updating the catalog. No build step.
