@@ -16,6 +16,7 @@ Browser games that give people something to do together before they decide wheth
 - **[Throwback](https://throwback-1.ai.studio/)** · A playable storytelling demo with four rounds and fictional partners. Try guessing how a story ends or imagining a different life. No sign-in or live matching in this showcase.
 - **[Emoji Code](https://emoji-code-geschlossener-pilot.ai.studio/)** · Decode emoji clues, compare secret choices and create a mini-adventure. Four rounds, solo or two players on one device. No sign-in or live matching.
 - **[Everyday Adventures](https://everyday-adventures-663424522262.us-west1.run.app/)** · Turn an ordinary walk into an absurd little mission. Try a fictional companion or share one device, and collect completed missions in a journal. No sign-in or live matching.
+- **[Good Feelings](https://good-feelings.ai.studio/)** · Choose fictional responses to conversation cards and build a card house together. The public demo is shared-device only, with no accounts or storage.
 
 ## Projects
 Append a trusted object to PROJECTS.json with unique id, name, category and description as [German, English], tech as string array, featured boolean, image and url. An optional source URL adds a source link. Use relative paths for internal files. Review external demos before updating the catalog. No build step.
