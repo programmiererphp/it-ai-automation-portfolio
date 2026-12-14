@@ -199,5 +199,25 @@
     "featured": false,
     "image": "screenshots/p6.jpg",
     "url": "https://storyduett.ai.studio/"
+  },
+  {
+    "id": "OK-ateliergrid",
+    "name": "AtelierGrid · Porträtraster & Zeichenhilfe",
+    "category": [
+      "Kreativwerkzeuge",
+      "Creative tools"
+    ],
+    "tech": [
+      "Browser",
+      "Bildverarbeitung",
+      "SVG"
+    ],
+    "description": [
+      "Porträts mit einem maßstäblichen Raster, Zell-Lupe und Druckansicht bearbeiten. Drei auswählbare Beispielmotive, ohne eigenes Foto.",
+      "Add a scaled grid to portraits, inspect individual cells and print. Three built-in examples, with no photo upload required."
+    ],
+    "featured": false,
+    "image": "media/ateliergrid.svg",
+    "url": "https://ateliergrid-portr-t-raster-zeichenhilfe.ai.studio/"
   }
 ]
