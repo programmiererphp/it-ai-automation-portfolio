@@ -182,6 +182,26 @@
     "url": "https://linemates.ai.studio/"
   },
   {
+    "id": "OK-throwback-showcase",
+    "name": "Throwback · Storytelling Showcase",
+    "category": [
+      "Lernen & Zusammenarbeit",
+      "Learning & collaboration"
+    ],
+    "tech": [
+      "React",
+      "TypeScript",
+      "Demo"
+    ],
+    "description": [
+      "Vier spielbare Runden mit fiktiven Geschichten: Erraten, wie eine Erinnerung endet, alternative Lebenswege erkunden und eine gemeinsame Idee entwickeln. Demo ohne Anmeldung oder Online-Matching.",
+      "Four playable rounds of fictional stories: guess how a memory ends, explore alternative lives and come up with a shared idea. No sign-in or live matching in this showcase."
+    ],
+    "featured": false,
+    "image": "media/throwback.svg",
+    "url": "https://throwback-1.ai.studio/"
+  },
+  {
     "id": "OK-6-V1",
     "name": "StoryDuett",
     "category": [
