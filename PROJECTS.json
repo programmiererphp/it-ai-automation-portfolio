@@ -199,5 +199,25 @@
     "featured": false,
     "image": "screenshots/p6.jpg",
     "url": "https://storyduett.ai.studio/"
+  },
+  {
+    "id": "OK-coin-counter",
+    "name": "Münzzähler für Kasseneinsatz",
+    "category": [
+      "Daten & Prozesse",
+      "Data & workflows"
+    ],
+    "tech": [
+      "Browser",
+      "Computer Vision",
+      "OpenCV.js"
+    ],
+    "description": [
+      "Prototyp für die optische Münzzählung: Beispielbild analysieren und Stückzahlen im druckbaren Zählblatt manuell korrigieren. Automatische Ergebnisse vor der Übernahme prüfen.",
+      "Prototype for optical coin counting: analyse a sample photo and correct counts in a printable cash sheet. Check automatic results before using them."
+    ],
+    "featured": false,
+    "image": "media/coin-counter.svg",
+    "url": "https://m-nzz-hler-f-r-kasseneinsatz-590645310944.us-west1.run.app/"
   }
 ]
