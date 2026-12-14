@@ -14,6 +14,7 @@ Browser games that give people something to do together before they decide wheth
 - **[LineMates](https://linemates.ai.studio/)** · A cooperative drawing game for adults. Players draw secret words along dotted paths and solve the pictures together.
 
 - **[Throwback](https://throwback-1.ai.studio/)** · A playable storytelling demo with four rounds and fictional partners. Try guessing how a story ends or imagining a different life. No sign-in or live matching in this showcase.
+- **[Emoji Code](https://emoji-code-geschlossener-pilot.ai.studio/)** · Decode emoji clues, compare secret choices and create a mini-adventure. Four rounds, solo or two players on one device. No sign-in or live matching.
 
 ## Projects
 Append a trusted object to PROJECTS.json with unique id, name, category and description as [German, English], tech as string array, featured boolean, image and url. An optional source URL adds a source link. Use relative paths for internal files. Review external demos before updating the catalog. No build step.
