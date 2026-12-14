@@ -222,6 +222,26 @@
     "url": "https://emoji-code-geschlossener-pilot.ai.studio/"
   },
   {
+    "id": "OK-everyday-adventures-showcase",
+    "name": "Everyday Adventures · Spielbare Demo",
+    "category": [
+      "Lernen & Zusammenarbeit",
+      "Learning & collaboration"
+    ],
+    "description": [
+      "Aus einem gewöhnlichen Spaziergang wird eine kuriose Mission. Fiktive Karten, ein eingebauter Spielpartner und ein gemeinsames Abenteuerjournal; auch zu zweit am selben Gerät.",
+      "Turn an ordinary stroll into an odd little mission. Play fictional cards with a built-in partner or share one device and add completed missions to a journal."
+    ],
+    "tech": [
+      "React",
+      "TypeScript",
+      "Demo"
+    ],
+    "featured": false,
+    "image": "media/everyday-adventures.svg",
+    "url": "https://everyday-adventures-663424522262.us-west1.run.app/"
+  },
+  {
     "id": "OK-6-V1",
     "name": "StoryDuett",
     "category": [
