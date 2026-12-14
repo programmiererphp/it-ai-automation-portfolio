@@ -202,6 +202,26 @@
     "url": "https://throwback-1.ai.studio/"
   },
   {
+    "id": "OK-emoji-code-showcase",
+    "name": "Emoji Code · Spielbare Demo",
+    "category": [
+      "Lernen & Zusammenarbeit",
+      "Learning & collaboration"
+    ],
+    "tech": [
+      "React",
+      "TypeScript",
+      "Demo"
+    ],
+    "description": [
+      "Vier Runden mit fiktiven Karten: Emoji-Botschaften entschlüsseln, geheime Entscheidungen vergleichen und ein Mini-Abenteuer erfinden. Allein oder zu zweit am selben Gerät, ohne Anmeldung oder Online-Matching.",
+      "Four rounds with fictional cards: decode emoji messages, compare secret choices and create a mini-adventure. Play solo or share one device. No sign-in or live matching."
+    ],
+    "featured": false,
+    "image": "media/emoji-code.svg",
+    "url": "https://emoji-code-geschlossener-pilot.ai.studio/"
+  },
+  {
     "id": "OK-6-V1",
     "name": "StoryDuett",
     "category": [
